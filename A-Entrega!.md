@@ -3,7 +3,7 @@ A Entrega!, é um empresa que faz as ligações entre motoboys e entregas de div
 Como funciona o aplicativo?
 - Integrantes
 
- Thiago Barrella :
+ Thiago Barrella: 
   Eu tenho 21 anos e estou cursando sistemas de informação no macknzie . Eu escolhi esse curso pois eu amo tecnologia e principalmente computador, e após 
   pesquisar sobre o curso descobri áreas que me interessaram cada vez mais como a de programador , que é uma areá muito importante hoje em dia.
 
