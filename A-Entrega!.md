@@ -2,9 +2,9 @@ A Entrega! é uma empresa que faz as ligações entre entregadores e entregas de
 
 - Como funciona o aplicativo?
 
-  O usuário irá informar o que deseja entregar, alimentos, pertences, e quaisquer objetos plausíveis, a localização de entrega para o motoboy/motorista, 
-  ao informar os dados o sistema irá apresentar os valores, se aceito, irá direcionar um entregador ao dominicilo para retirada do objeto e entregar ao 
-  destino solicitado nas informações apresentadas pelo o usuário.
+  O usuário irá informar o que deseja entregar, alimentos, pertences, e quaisquer objetos plausíveis. A localização será requisitada e os valores, 
+  se aceito, o entragador será requisitado, indo ao dominicílo para retirada do objeto e entregar ao destino solicitado nas informações apresentadas 
+  pelo o usuário.
  
 ***
 
