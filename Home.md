@@ -12,4 +12,5 @@ Eu sempre tive uma forte ligação com computadores e interesse em tecnologia, d
 ***
 
 Link do Lucidchart: https://lucid.app/lucidchart/30b42f3b-c4cb-4268-9cdf-25653bf3033e/edit?beaconFlowId=56D387B099A795CB&page=0_0#
+
 Link do vídeo: 
