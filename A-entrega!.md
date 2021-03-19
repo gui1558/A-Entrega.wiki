@@ -9,4 +9,9 @@
       arquitetura e urbanismo eu não sabia o que fazer e nisso eu procurei cursos que tinham ligação com computação e nisso encontrei o curso de SI.
     
     ## Yan Rocha 32054246 :
-   
+    
+***
+
+Link do Diagrama : https://lucid.app/lucidchart/30b42f3b-c4cb-4268-9cdf-25653bf3033e/edit?beaconFlowId=56D387B099A795CB&page=0_0#
+
+Link do video : 
