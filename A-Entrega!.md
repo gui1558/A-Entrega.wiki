@@ -8,4 +8,4 @@ A Entrega! é uma empresa que faz as ligações entre entregadores e entregas de
 
 Link do Lucidchart: https://lucid.app/lucidchart/30b42f3b-c4cb-4268-9cdf-25653bf3033e/edit?beaconFlowId=56D387B099A795CB&page=0_0#
 
-Link do vídeo: 
+Link do vídeo: https://www.youtube.com/watch?v=48BeFMZ5L14
