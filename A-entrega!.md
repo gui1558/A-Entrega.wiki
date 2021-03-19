@@ -8,7 +8,7 @@
    Meu nome é Guilherme, tenho 24 anos, eu sempre tive uma forte ligação com computadores e interesse em tecnologia, depois de cursar por 3 anos 
    arquitetura e urbanismo eu não sabia o que fazer e nisso eu procurei cursos que tinham ligação com computação e nisso encontrei o curso de SI.
     
-  # Yanm Rocha 32054246 :
+  # Yann Rocha 32054246 :
     
 ***
 
