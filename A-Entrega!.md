@@ -3,7 +3,7 @@ A Entrega! é uma empresa que faz as ligações entre motoboys e entregas de div
 - Como funciona o aplicativo?
 
   O usuário irá informar o objeto de entrega (chave, documentos, etc), e a localização de entrega para o motoboy/motorista, ao informar os dados o sistema 
-  irá apresentar os valores, se aceito irá direcionar um entregador(motoboy, motorista) ao dominicilo para retirada do objeto e entregar ao destino 
+  irá apresentar os valores, se aceito irá direcionar um motoboy/motorista ao dominicilo para retirada do objeto e entregar ao destino 
   solicitado nas informações apresentadas pelo o usuário.
  
 ***
