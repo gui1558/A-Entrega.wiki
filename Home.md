@@ -7,6 +7,11 @@ Eu tenho 21 anos e estou cursando sistemas de informação no macknzie . Eu esco
 Eu sempre tive uma forte ligação com computadores e interesse em tecnologia, depois de cursar por 3 anos arquitetura e urbanismo eu não sabia o que fazer e nisso eu procurei cursos que tinham ligação com computação e nisso encontrei o curso de SI.
 
 # Yann Rocha 32054246 :
+Sou um desenvolvedor freelancer apaixonado pela arte de programar, atualmente estou
+cursando Sistemas de Informação na Mackenzie. Estou a procura de uma empresa que possa
+me acolher nesse começo de carreira e me proporcionar meios para adquirir mais
+conhecimentos e novas habilidades. Ademais, creio que meu comprometimento e dedicação
+pode ser de grande valia para o projeto, equipe e empresa.
 
 
 ***
