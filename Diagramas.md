@@ -1,1 +1,4 @@
-## Diagrama de Atividade![file:///C:/Users/guica.LAPTOP-V8HOOQF1/Downloads/diagramametodo.pdf](file:///C:/Users/guica.LAPTOP-V8HOOQF1/Downloads/diagramametodo.pdf)
+## Diagrama de Atividade
+https://www.dropbox.com/home?preview=Diagramas+de+atividades.png
+## Diagrama do método
+https://www.dropbox.com/home?preview=1616974623.jpg
