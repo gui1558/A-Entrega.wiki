@@ -1,4 +1,1 @@
-![Diagrama de Atividade](https://www.dropbox.com/home?preview=1616974623.jpg)## Diagrama de Atividade
-https://www.dropbox.com/home?preview=Diagramas+de+atividades.png
-## Diagrama do método
-https://www.dropbox.com/home?preview=1616974623.jpg
+![Diagrama de Atividade](https://drive.google.com/file/d/1QYsLTuh47PR82aeED5ybjpjlHT4ZdBLy/view?usphttps://drive.google.com/file/d/1QYsLTuh47PR82aeED5ybjpjlHT4ZdBLy/view)
