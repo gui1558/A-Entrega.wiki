@@ -5,7 +5,3 @@ A Entrega! é uma empresa que faz as ligações entre entregadores e entregas de
  O usuário irá informar o que deseja entregar, alimentos, pertences, e quaisquer objetos plausíveis. O app busca os entregadores mais próximos do usuário visando o menor custo de entrega. O Motoboy/Motorista recebe a localização do usuário(ponto A) e após efetuar a retirada da encomenda o app informa a localização da entrega(ponto B). O app estipula um prazo para a entrega, baseado na distância do ponto A ao B, que caso o motoboy atrase o aplicativo automaticamente informa o motoboy do atraso e abre um chat de bate-papo para que ele informe para o usuário o motivo do atraso. Em suma, quando o entregador chegar no ponto B, o remetente deverá confirmar a integridade do pacote e caso tudo esteja bem ele confirma a entrega escaneando o QR CODE do entregador.
  
 ***
-
-Link do Lucidchart: https://lucid.app/lucidchart/30b42f3b-c4cb-4268-9cdf-25653bf3033e/edit?beaconFlowId=56D387B099A795CB&page=0_0#
-
-Link do vídeo: https://www.youtube.com/watch?v=48BeFMZ5L14
