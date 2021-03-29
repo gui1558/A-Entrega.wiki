@@ -1,1 +1,1 @@
-Welcome to the Canal wiki!
+Welcome to the A Entrega! wiki
