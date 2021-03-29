@@ -1,5 +1,5 @@
 ## Diagrama de Atividades
-https://drive.google.com/file/d/1Oq5LegzTT82WTc0raQ0LJ7LjbtfIcRPw/view?usp=sharing
+![](https://github.com/gui1558/A-Entrega/blob/main/wiki_imagem/Diagramas%20de%20atividades.png)
 
-## Diagrama de método
-https://drive.google.com/file/d/1F2akPNU4M5b9W15KuUHX44ArklPI1w6v/view?usp=sharing
+## Diagrama de métodos
+![](https://github.com/gui1558/A-Entrega/blob/main/wiki_imagem/1616974623.png)
