@@ -7,5 +7,7 @@ Link do vídeo: https://www.youtube.com/watch?v=48BeFMZ5L14
 ![Diagrama em branco (2)](https://user-images.githubusercontent.com/80232854/115634455-a1a54a80-a344-11eb-9a83-b8fc8cc416e7.png)
 ## Diagrama de Estados
 ![WhatsApp Image 2021-04-22 at 07 47 36](https://user-images.githubusercontent.com/80232854/115634799-4a53aa00-a345-11eb-8185-940f0785df4a.jpeg)
+## Diagrama de caso de uso
+![Diagramas de atividades](https://user-images.githubusercontent.com/80232854/118416945-61599380-b688-11eb-820e-7885b6a5cada.jpeg)
 ## Designer Tela (Funcionamento)
 ![Tabacaria](https://user-images.githubusercontent.com/80232854/115412519-c1186800-a1ca-11eb-9740-6debdb1728b7.jpg)
