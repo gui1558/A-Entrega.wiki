@@ -4,7 +4,7 @@
 Link do vídeo: https://www.youtube.com/watch?v=48BeFMZ5L14
 
 ## Diagrama de métodos
-![Diagrama em branco (2)](https://user-images.githubusercontent.com/80232854/115634455-a1a54a80-a344-11eb-9a83-b8fc8cc416e7.png)
+![Diagrama de Classe](https://user-images.githubusercontent.com/80232854/120339980-8e68a000-c330-11eb-8d1f-da97c6b9d70a.png)
 ## Diagrama de Estados
 ![Diagrama de Classe](https://user-images.githubusercontent.com/80232854/120339980-8e68a000-c330-11eb-8d1f-da97c6b9d70a.png)
 ## Diagrama de caso de uso
