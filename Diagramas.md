@@ -6,7 +6,7 @@ Link do vídeo: https://www.youtube.com/watch?v=48BeFMZ5L14
 ## Diagrama de métodos
 ![Diagrama de Classe](https://user-images.githubusercontent.com/80232854/120339980-8e68a000-c330-11eb-8d1f-da97c6b9d70a.png)
 ## Diagrama de Estados
-![Diagrama de Classe](https://user-images.githubusercontent.com/80232854/120339980-8e68a000-c330-11eb-8d1f-da97c6b9d70a.png)
+![WhatsApp Image 2021-04-22 at 07 47 36](https://user-images.githubusercontent.com/80232854/120341194-a4c32b80-c331-11eb-8456-591f31344310.jpeg)
 ## Diagrama de caso de uso
 ![Diagramas de atividades (2) (1)](https://user-images.githubusercontent.com/80232854/118426557-c968a380-b6a1-11eb-8945-c3aa098077c6.jpeg)
 ## Diagrama de Sequencia
