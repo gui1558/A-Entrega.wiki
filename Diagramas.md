@@ -8,7 +8,7 @@ Link do vídeo: https://www.youtube.com/watch?v=48BeFMZ5L14
 ## Diagrama de Estados
 ![WhatsApp Image 2021-04-22 at 07 47 36](https://user-images.githubusercontent.com/80232854/120341194-a4c32b80-c331-11eb-8456-591f31344310.jpeg)
 ## Diagrama de caso de uso
-![Diagramas de atividades (2) (1)](https://user-images.githubusercontent.com/80232854/118426557-c968a380-b6a1-11eb-8945-c3aa098077c6.jpeg)
+![UseCaseDiagram1](https://user-images.githubusercontent.com/80232854/120346796-aa6f4000-c336-11eb-9225-fe1cb48e59fb.png)
 ## Diagrama de Sequencia
 ![Diagramas de atividades (1)](https://user-images.githubusercontent.com/80232854/118426282-53643c80-b6a1-11eb-9a7f-c4dc7d811a16.jpeg)
 ## Designer Tela (Funcionamento)
